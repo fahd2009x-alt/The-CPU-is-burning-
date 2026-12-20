@@ -10,5 +10,9 @@
        }</style>
 </head>
 <body class="bg-[url('boom.png')] bg-center bg-no-repeat bg-cover min-h-screen text-center font-bold font-[cursive]">
-   <div class="bg-white/90 text-left relative left-8 rounded-2xl w-fit px-4 py-2 relative top-16"><a href="index.html" class="text-4xl text-red-500">Retry</a></div>
-   <div class="bg-white/90 rounded-2xl mx-auto px-4 py-2 w-fit relative top-[650px]"><h1 class="text-4xl text-red-500">GAME OVER!!!!!!</h1></div>
+   <div id="retry"class="hidden bg-white/90 text-left relative left-8 rounded-2xl w-fit px-4 py-2 relative top-16"><a href="index.html" class="text-4xl text-red-500">Retry</a></div>
+   <div class="bg-white/90 rounded-2xl mx-auto px-4 py-2 sticky w-fit relative top-[650px]"><h1 class="text-4xl text-red-500 sticky">GAME OVER!!!!!!</h1></div>
+   <script>
+    setTimeout(() =>
+{document.getElementById("retry").classList.remove("hidden");}, 3500);
+   </script>
