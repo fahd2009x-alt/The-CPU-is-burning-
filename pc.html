@@ -13,24 +13,32 @@
     <img src="thispc.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[367px] top-[55px] w-[80px]">
     <img src="gallery.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[70px] w-[80px]">
     <img src="bin.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[95px] w-[80px]">
-    <img src="brave.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[120px] w-[90px]">
+    <img src="brave.png" onclick="openPopup('brave')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[120px] w-[90px]">
     <img src="vscode.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[290px] w-[90px]">
-    <img src="gta6.png" onclick="openPopup()" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[290px] w-[100px]">
+    <img src="gta6.png" onclick="openPopup('gta6')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[290px] w-[100px]">
     <img src="cool.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[280px] w-[90px]">
-    <div id="Popup" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
-        <div class="bg-white border-2 border-black rounded-2xl">
-            <p class="text-black text-lg p-4"> In future updates!!!!</p>
-        <button onclick="closePopup()" class="bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
+        <div id="gta6" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
+            <div class="bg-white border-2 border-black rounded-2xl">
+            <p class="text-black text-lg p-4"> Did you really expect something?</p>
+              <button onclick="closePopup('gta6')" class="bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
         </div>
-    </div>
+        </div>
+        <div id="brave" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
+             <div class="bg-white border-2 border-black rounded-2xl">
+            <p class="text-black text-lg p-4"> Best browser (Youtube's biggest enemy)</p>
+        <button onclick="closePopup('brave')" class="bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
+        </div>
+        </div>
     <script>
-        function openPopup() {
-            document.getElementById("Popup").classList.remove("opacity-0", "pointer-events-none");
-            document.getElementById("Popup").classList.add("opacity-100");
+        function openPopup(id) {
+            document.getElementById(id).classList.remove("opacity-0", "pointer-events-none");
+            document.getElementById(id).classList.add("opacity-100");
         }
-        function closePopup() {
-            document.getElementById("Popup").classList.remove("opacity-100");
-            document.getElementById("Popup").classList.add("opacity-0", "pointer-events-none");
+        function closePopup(id) {
+            document.getElementById(id).classList.remove("opacity-100");
+            document.getElementById(id).classList.add("opacity-0", "pointer-events-none");
         }
     </script>
+    </body>
+</html>
     
