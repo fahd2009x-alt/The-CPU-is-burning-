@@ -10,12 +10,12 @@
        }</style>
 </head>
 <body class="bg-[url('bg.png')] bg-center bg-no-repeat bg-cover min-h-screen text-center font-bold font-[cursive]">
-    <div id="choices" class="opacity-0 pointer-events-none transition-opacity duration-1000 relative right-36 top-16" >
-        <div class="bg-black/80 rounded-3xl py-2 px-4 w-fit border-white border-2 relative left-48 -top-12 mx-auto">
+    <div class="relative right-36 top-16" >
+        <div id="question" class="opacity-0 pointer-events-none transition-opacity duration-1000 bg-black/80 rounded-3xl py-2 px-4 w-fit border-white border-2 relative left-48 -top-12 mx-auto">
         <h1 class="text-4xl text-white ">Do you want to help him??</h1>
     </div>
    <!--choices-->
-    <div class="flex justify-center gap-6 py-16 px-4 w-fit min-w-max relative left-40 -top-16 mx-auto">
+    <div id="choices" class="opacity-0 pointer-events-none transition-opacity duration-1000 flex justify-center gap-6 py-16 px-4 w-fit min-w-max relative left-40 -top-16 mx-auto">
         <a href="boom.html">
         <div class="bg-red-700/90 rounded-3xl border-white border-2"><p class="text-lg text-white font-bold mb-4 py-2 px-4">No!!! He is a demon!</p>
         <p class=" text-lg px-4 py-2 text-white font-bold">He'll probably use the pc to hunt some humans!</p></div>
@@ -31,10 +31,14 @@
     </div>
     <script>
         setTimeout(() => {
-            const choices = document.getElementById("choices");
-            choices.classList.remove("opacity-0", "pointer-events-none");
-            choices.classList.add("opacity-100");
-        }, 2000);</script>
+            document.getElementById("question").classList.remove("opacity-0", "pointer-events-none");
+            document.getElementById("question").classList.add("opacity-100");
+        }, 3000);
+        setTimeout(() => {
+        document.getElementById("choices").classList.remove("opacity-0", "pointer-events-none");
+        document.getElementById("choices").classList.add("opacity-100");
+        }, 5000);
+        </script>       
 </body>
 </html>
 
