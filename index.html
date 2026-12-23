@@ -3,33 +3,30 @@
 <head>
     <meta charset ="UTF-8">
     <title> Save my CPU from throttling</title>
-<link rel="icon" href="icon.png" type="image/png"></icon>
+    <link rel="icon" href="icon.png" type="image/png">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
        html, body {
         cursor: url(cursor.png), auto; 
        }</style>
 </head>
-<body class="bg-[url('bg.png')] bg-center bg-no-repeat bg-cover min-h-screen text-center font-bold font-[cursive]">
-    <div class="relative right-36 top-16" >
-        <div id="question" class="opacity-0 pointer-events-none transition-opacity duration-1000 bg-black/80 rounded-3xl py-2 px-4 w-fit border-white border-2 relative left-48 -top-12 mx-auto">
-        <h1 class="text-4xl text-white ">Do you want to help him??</h1>
+<body class="text-center font-bold font-[cursive]">
+    <div class="relative"> 
+        <img src="bg.png" class="w-full h-auto block">
+        <div id="question" class="opacity-0 pointer-events-none transition-opacity duration-1000 bg-black/80 rounded-[1.5vw] py-[0.5vw] px-[1.2vw] w-fit border-white border-2 absolute top-[4%] left-1/2 -translate-x-1/2">
+        <h1 class="text-[2.3vw] text-white ">Do you want to help him??</h1>
     </div>
    <!--choices-->
-    <div id="choices" class="opacity-0 pointer-events-none transition-opacity duration-1000 flex justify-center gap-6 py-16 px-4 w-fit min-w-max relative left-40 -top-16 mx-auto">
-        <a href="boom.html">
-        <div class="bg-red-700/90 rounded-3xl border-white border-2"><p class="text-lg text-white font-bold mb-4 py-2 px-4">No!!! He is a demon!</p>
-        <p class=" text-lg px-4 py-2 text-white font-bold">He'll probably use the pc to hunt some humans!</p></div>
-        </a> 
-   <a href="pc.html"><div class="bg-green-700/90 rounded-3xl border-white border-2 relative"><p class=" max-w-sm text-lg text-white py-4 px-4">Of course I'll help him!</p></div></a>
-</div></div> 
-<!--what the demon says-->
+    <div id="choices" class="opacity-0 pointer-events-none transition-opacity duration-1000 flex justify-center gap-[2vw] w-fit absolute top-[18%] left-[22%]">
+        <a href="boom.html"><div class="bg-red-700/90 rounded-[1.5vw] border-white border-2 px-[1.2vw] py-[0.8vw]"><p class="text-[1.2vw] text-white font-bold mb-[0.6vw]">No!!! He is a demon!</p>
+        <p class=" text-[1.2vw] text-white font-bold">He'll probably use the pc to hunt some humans!</p></div></a> 
+   <a href="pc.html"><div class="bg-green-700/90 rounded-[1.5vw] border-white border-2 px-[1.2vw] py-[0.8vw]"><p class=" max-w-sm text-[1.2vw] text-white">Of course I'll help him!</p></div></a>
 </div>
-    <div class="bg-yellow-400/75 border-white border-2 sticky rounded-3xl py-10 px-2 w-fit relative left-[150px] top-[500px] mx-auto">
-        <h1 class=" text-lg text-black"> Bro!!! Help me please!!</h1> 
-        <h1 class="text-lg text-black mt-4">My CPU temperature is 100℃!</h1>
-        <h1 class="text-lg text-black mt-4">💀💀💀🔥🔥🔥🔥</h1>
-    </div>
+<!--what the demon says-->
+<div class="bg-yellow-400/75 border-white border-2 rounded-[1.5vw] py-[0.8vw] px-[1.2vw] w-fit absolute left-[40%] top-[70%]">
+        <h1 class="text-[1.2vw] text-black"> Bro!!! Help me please!!</h1> 
+        <h1 class="text-[1.2vw] text-black mt-[0.6vw]">My CPU temperature is 100℃!</h1>
+        <h1 class="text-[1.2vw] text-black mt-[0.6vw]">💀💀💀🔥🔥🔥🔥</h1></div></div>
     <script>
         setTimeout(() => {
             document.getElementById("question").classList.remove("opacity-0", "pointer-events-none");

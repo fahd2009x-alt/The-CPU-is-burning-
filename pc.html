@@ -10,16 +10,17 @@
         cursor: url(cursor.png), auto; 
        }</style>
 </head>
-<body class="bg-[url('win11.png')] bg-center bg-no-repeat bg-cover min-h-screen text-center font-bold font-[cursive]">
-    <img src="thispc.png" onclick="openPopup('thispc')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[367px] top-[55px] w-[80px]">
-    <img src="gallery.png"  onclick="openPopup('gallery')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[70px] w-[80px]">
-    <img src="bin.png"  onclick="openPopup('bin')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[95px] w-[80px]">
-    <img src="brave.png" onclick="openPopup('brave')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[120px] w-[90px]">
-    <img src="vscode.png" onclick="openPopup('vscode')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[290px] w-[90px]">
-    <img src="gta6.png" onclick="openPopup('gta6')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[290px] w-[100px]">
-    <img src="cool.png" onclick="openPopup('cool')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[280px] w-[90px]">
+<body class="text-center font-bold font-[cursive]">
+    <div class="relative">
+        <img src="win11.png" class="w-full h-auto block">
+    <img src="thispc.png" onclick="openPopup('thispc')" class="hover:scale-[1.15] duration-300 absolute left-[23%] top-[12.8%] w-[5%]">
+    <img src="gallery.png"  onclick="openPopup('gallery')" class="hover:scale-[1.15] duration-300 absolute left-[23%] top-[23.5%] w-[5%]">
+    <img src="bin.png"  onclick="openPopup('bin')" class="hover:scale-[1.15] duration-300 absolute left-[23%] top-[35%] w-[5%]">
+    <img src="brave.png" onclick="openPopup('brave')" class="hover:scale-[1.15] duration-300 absolute left-[23%] top-[46%] w-[5%]">
+    <img src="vscode.png" onclick="openPopup('vscode')" class="hover:scale-[1.15] duration-300 absolute left-[22.7%] top-[58%] w-[5%]">
+    <img src="gta6.png" onclick="openPopup('gta6')" class="hover:scale-[1.15] duration-300 absolute left-[31%] top-[11.5%] w-[6%]">
+    <img src="cool.png" onclick="openPopup('cool')" class="hover:scale-[1.15] duration-300 absolute left-[31.5%] top-[24.5%] w-[5.2%]">
         
-    
     <div id="gta6" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
             <div class="bg-white border-2 border-black rounded-2xl">
            <img src="gta6menu.png" class="mx-auto rounded-xl w-[1000px]">
@@ -65,7 +66,7 @@
         </div>
         </div>
 
-
+</div>
     <script>
         function openPopup(id) {
             document.getElementById(id).classList.remove("opacity-0", "pointer-events-none");
