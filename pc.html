@@ -3,7 +3,7 @@
 <head>
     <meta charset ="UTF-8">
     <title> Save my CPU from throttling</title>
-    <link rel="icon" href="data:image/svg+xml, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" type="image/png">
+    <link rel="icon" href="icon.png" type="image/png"></icon>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
        html, body {
@@ -11,25 +11,61 @@
        }</style>
 </head>
 <body class="bg-[url('win11.png')] bg-center bg-no-repeat bg-cover min-h-screen text-center font-bold font-[cursive]">
-    <img src="thispc.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[367px] top-[55px] w-[80px]">
-    <img src="gallery.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[70px] w-[80px]">
-    <img src="bin.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[95px] w-[80px]">
+    <img src="thispc.png" onclick="openPopup('thispc')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[367px] top-[55px] w-[80px]">
+    <img src="gallery.png"  onclick="openPopup('gallery')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[70px] w-[80px]">
+    <img src="bin.png"  onclick="openPopup('bin')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[95px] w-[80px]">
     <img src="brave.png" onclick="openPopup('brave')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[365px] top-[120px] w-[90px]">
-    <img src="vscode.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[290px] w-[90px]">
+    <img src="vscode.png" onclick="openPopup('vscode')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[290px] w-[90px]">
     <img src="gta6.png" onclick="openPopup('gta6')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[290px] w-[100px]">
-    <img src="cool.png" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[280px] w-[90px]">
-        <div id="gta6" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
+    <img src="cool.png" onclick="openPopup('cool')" class="hover:scale-[1.15] duration-300 mx-auto relative right-[220px] -top-[280px] w-[90px]">
+        
+    
+    <div id="gta6" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
             <div class="bg-white border-2 border-black rounded-2xl">
-            <p class="text-black text-lg p-4"> Did you really expect something?</p>
-              <button onclick="closePopup('gta6')" class="bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
+           <img src="gta6menu.png" class="mx-auto rounded-xl w-[1000px]">
+              <button onclick="closePopup('gta6')" class="relative top-2 bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
         </div>
         </div>
+
+
         <div id="brave" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
              <div class="bg-white border-2 border-black rounded-2xl">
-            <p class="text-black text-lg p-4"> Best browser (Youtube's biggest enemy)</p>
-        <button onclick="closePopup('brave')" class="bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
+             <img src="webooj.png" class="rounded-xl mx-auto w-[1000px]">
+        <button onclick="closePopup('brave')" class="relative top-2 bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
         </div>
         </div>
+
+
+        <div id="vscode" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
+             <div class="bg-white border-2 border-black rounded-2xl">
+       <img src="demoncode.png" class="rounded-xl mx-auto w-[1000px]">
+        <button onclick="closePopup('vscode')" class="relative top-2 bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
+        </div>
+        </div>
+
+
+        <div id="bin" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
+             <div class="bg-white border-2 border-black rounded-2xl">
+            <img src="deleted.png" class="mx-auto rounded-xl w-[1000px]">
+        <button onclick="closePopup('bin')" class="relative top-2 bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
+        </div>
+        </div>
+
+        <div id="gallery" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
+             <div class="bg-white border-2 border-black rounded-2xl">
+            <img src="galleryimage.png" class="mx-auto rounded-xl w-[400px]">
+        <button onclick="closePopup('gallery')" class="relative top-2 bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
+        </div>
+        </div>
+
+        <div id="thispc" class="bg-black/60 opacity-0 pointer-events-none transition-opacity duration-300 fixed inset-0 flex items-center justify-center">
+             <div class="bg-white border-2 border-black rounded-2xl">
+             <img src="demonpc.png" class="rounded-xl mx-auto w-[1000px]">
+        <button onclick="closePopup('thispc')" class="relative top-2 bg-black text-white px-4 py-2 rounded-lg mb-4">Close</button>
+        </div>
+        </div>
+
+
     <script>
         function openPopup(id) {
             document.getElementById(id).classList.remove("opacity-0", "pointer-events-none");
